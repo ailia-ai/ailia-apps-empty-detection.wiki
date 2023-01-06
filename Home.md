@@ -1,3 +1,4 @@
 # History
 
+- 1.0.1 Fix tupple error when json load on python 3.7
 - 1.0.0 First version
